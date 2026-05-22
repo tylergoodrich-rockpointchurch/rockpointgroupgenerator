@@ -1,0 +1,2 @@
+# rockpointgroupgenerator
+Generate camp groups
